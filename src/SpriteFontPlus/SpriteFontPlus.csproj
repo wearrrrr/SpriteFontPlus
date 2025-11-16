@@ -17,7 +17,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../../../KNI/Platforms/Kni.Platform.SDL2.GL.csproj" />
+    <ProjectReference Include="../../../kni/Platforms/Kni.Platform.SDL2.GL.csproj" />
   </ItemGroup>
 
 </Project>
